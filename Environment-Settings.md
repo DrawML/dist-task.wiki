@@ -10,6 +10,7 @@ A Guide for Environment Settings for Dist-Task
 2. install nvidia graphic driver
 3. install cuDNN
 4. install tensorflow (must be python 3.5 above)
+5. install pycuda
 <br>
 ...
 
