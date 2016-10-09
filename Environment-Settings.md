@@ -11,6 +11,12 @@ A Guide for Environment Settings for Dist-Task
 3. install cuDNN
 4. install tensorflow (must be python 3.5 above)
 5. install pycuda
+ - sudo apt-get install build-essential python-dev python-setuptools libboost-python-dev libboost-thread-dev -y
+ - sudo apt-get install libboost-all-dev
+ - export PATH="$CUDA_HOME/include:$CUDA_HOME/bin:$PATH"
+ - export CUDA_ROOT=$CUDA_HOME
+ - sudo pip3 install pycuda
+ - .....
 <br>
 ...
 
